@@ -57,7 +57,7 @@ ${barras.map(fila).join('\n')}
 <header class="portada banda"><div class="luces" aria-hidden="true"><i></i><i></i><i></i></div>
 <nav><a class="marca" href="#${L}">${esc(perfil.nombre)}</a><div class="menu">${menu.map((m) => `<a href="#${id(m)}">${t(textos[m])}</a>`).join('')}</div><a class="cambio" href="#${i ? 'es' : 'en'}" lang="${i ? 'es' : 'en'}">${i ? 'Español' : 'English'}</a></nav>
 <div class="intro"><div><p class="rol"><b>${esc(perfil.nombre)}</b>${t(perfil.rol)}</p><h1>${t(perfil.titular)}</h1></div>
-<div><p>${t(perfil.frase)}</p><p class="anios-exp">${t(perfil.respaldo)}</p><p class="acciones"><a class="boton" href="#${id('contacto')}">${t(textos.cotizar)}</a><a class="enlace" href="#${id('proyectos')}">${t(textos.verProyectos)}</a><a class="enlace" href="${sitio.linkedin}">LinkedIn</a></p></div></div>
+<div><p>${t(perfil.frase)}</p><p class="respaldo-exp">${t(perfil.respaldo)}</p><p class="acciones"><a class="boton" href="#${id('contacto')}">${t(textos.cotizar)}</a><a class="enlace" href="#${id('proyectos')}">${t(textos.verProyectos)}</a><a class="enlace" href="${sitio.linkedin}">LinkedIn</a></p></div></div>
 ${trayectoria}
 </header>
 <main>

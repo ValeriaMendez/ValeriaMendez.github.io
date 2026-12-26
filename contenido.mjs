@@ -19,7 +19,10 @@ export const perfil = {
     'Convierto datos dispersos en decisiones claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
     'I turn scattered data into clear decisions. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',
   ],
-  respaldo: ['Más de 4 años de experiencia, incluido el sector telecomunicaciones.', 'More than 4 years of experience, including the telecommunications sector.'],
+  respaldo: [
+    'En más de 4 años pasé del análisis de sistemas a la prevención de fraude y a la coordinación de calidad en telecomunicaciones. He administrado bases de datos, identificado patrones de fraude y elaborado informes para la alta dirección. Por eso entiendo la operación detrás de cada número y convierto procesos complejos en indicadores que tu equipo puede usar.',
+    'In more than 4 years I have gone from systems analysis to fraud prevention and quality coordination in telecommunications. I have managed databases, identified fraud patterns and prepared reports for senior management. That is why I understand the operation behind each number and turn complex processes into indicators your team can use.',
+  ],
 }
 
 // Fechas en formato AAAA-MM. `fin: null` significa "Actualidad": al dejar un puesto, escribe aquí el último mes.

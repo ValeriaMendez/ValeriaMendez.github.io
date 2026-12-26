@@ -93,11 +93,11 @@ ${c.habilidades.map(([g, xs]) => `<div><dt>${t(g)}</dt><dd><ul>${xs.map((x) => `
 }
 
 const persona = {
-  '@context': 'https://schema.org', '@type': 'Person', name: perfil.nombre, jobTitle: perfil.rol[1], url: sitio.url,
+  '@context': 'https://schema.org', '@type': 'Person', name: perfil.nombre, jobTitle: 'Business Intelligence and Data Analyst', url: sitio.url,
   sameAs: [sitio.linkedin, sitio.github],
   knowsAbout: c.habilidades.slice(0, 3).flatMap(([, xs]) => xs.map((x) => (Array.isArray(x) ? x[1] : x))),
 }
-const titulo = `${perfil.nombre}, BI y Data Analyst`
+const titulo = `${perfil.nombre}, BI y soluciones web con IA`
 
 writeFileSync('index.html', `<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">

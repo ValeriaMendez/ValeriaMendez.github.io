@@ -13,7 +13,7 @@ export const sitio = {
 
 export const perfil = {
   nombre: 'Valeria Méndez',
-  rol: ['Especialista en Business Intelligence y dashboards web', 'Business Intelligence and web dashboard specialist'],
+  rol: ['Especialista en Business Intelligence y soluciones web a medida con IA', 'Specialist in Business Intelligence and custom web solutions with AI'],
   titular: ['Tus datos ya tienen las respuestas. Yo las hago visibles.', 'Your data already has the answers. I make them visible.'],
   frase: [
     'Convierto datos dispersos en decisiones claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
@@ -139,7 +139,7 @@ export const proyectos = [
 ]
 
 export const textos = {
-  descripcion: ['Portafolio de Valeria Méndez: Business Intelligence, dashboards en Power BI y soluciones web a medida.', 'Portfolio of Valeria Méndez: business intelligence, Power BI dashboards and custom web solutions.'],
+  descripcion: ['Portafolio de Valeria Méndez: Business Intelligence, dashboards en Power BI y soluciones web a medida con IA.', 'Portfolio of Valeria Méndez: business intelligence, Power BI dashboards and custom web solutions with AI.'],
   saltar: ['Ir al contenido', 'Skip to content'],
   proyectos: ['Proyectos', 'Projects'],
   experiencia: ['Experiencia', 'Experience'],

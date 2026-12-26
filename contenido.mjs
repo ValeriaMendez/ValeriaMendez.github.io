@@ -13,8 +13,8 @@ export const sitio = {
 
 export const perfil = {
   nombre: 'Valeria Méndez',
-  rol: ['BI y Data Analyst', 'BI & Data Analyst'],
-  titular: ['Dashboards y soluciones web para decidir con datos', 'Dashboards and web solutions for data-driven decisions'],
+  rol: ['Especialista en Business Intelligence y dashboards web', 'Business Intelligence and web dashboard specialist'],
+  titular: ['Tus datos ya tienen las respuestas. Yo las hago visibles.', 'Your data already has the answers. I make them visible.'],
   frase: [
     'Convierto datos dispersos en decisiones claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
     'I turn scattered data into clear decisions. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',

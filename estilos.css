@@ -6,7 +6,8 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
-h1{font-size:clamp(36px,4.6vw,56px);line-height:1.04;text-wrap:balance;font-weight:600;letter-spacing:-.03em}
+h1 span{display:block;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,64px);line-height:1.04;text-wrap:balance;font-weight:600;letter-spacing:-.03em}
 h2{font-size:clamp(30px,3.6vw,42px);line-height:1.08;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
 h3{font-size:21px;line-height:1.25;font-weight:600}
 a{color:var(--enlace);text-underline-offset:4px}
@@ -28,10 +29,10 @@ a{color:var(--enlace);text-underline-offset:4px}
 @keyframes deriva{from{transform:translate3d(-7vw,-4vh,0)}to{transform:translate3d(14vw,10vh,0) scale(1.15)}}
 nav{display:flex;align-items:center;gap:8px 28px;padding-block:18px;font-size:16px}
 nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}nav a:hover{text-decoration:underline}
-.marca{font-weight:600;margin-right:auto}.menu{display:flex;gap:24px}
+.marca{font-weight:600;font-size:23px;letter-spacing:-.015em;gap:12px;margin-right:auto}nav .marca:hover{text-decoration:none}.menu{display:flex;gap:24px}
 .cambio{border:1px solid #ffffff70;border-radius:22px;padding-inline:16px}
 .intro{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end;padding-block:clamp(24px,4vw,52px) clamp(28px,3.4vw,44px)}
-.rol{font-size:clamp(20px,2.2vw,25px);line-height:1.25;color:var(--claro);margin-bottom:14px}.rol b{display:block;color:#f2faf9;font-weight:600}
+.rol{font-size:clamp(20px,2.2vw,25px);line-height:1.25;color:var(--claro);margin-bottom:14px;text-wrap:balance}
 .respaldo-exp{margin-top:12px}
 .acciones{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:20px}
 .boton,.enlace{display:inline-flex;align-items:center;min-height:46px;font-weight:600}

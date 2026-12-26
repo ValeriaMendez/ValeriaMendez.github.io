@@ -24,8 +24,8 @@ export const perfil = {
     'In more than 4 years I have gone from systems analysis to fraud prevention and quality coordination in telecommunications. I have managed databases, identified fraud patterns and prepared reports for senior management. That is why I understand the operation behind each number and turn complex processes into indicators your team can use.',
   ],
   web: [
-    'También creo soluciones web con IA: he desarrollado proyectos personales de analítica para clínicas y de ciberseguridad.',
-    'I also create web solutions with AI: I have built personal projects in clinic analytics and cybersecurity.',
+    'También creo soluciones web con IA: dashboards diseñados para que las clínicas sigan sus indicadores clave y los equipos de ciberseguridad detecten riesgos a tiempo.',
+    'I also create web solutions with AI: dashboards designed to help clinics track their key metrics and cybersecurity teams spot risks in time.',
   ],
 }
 

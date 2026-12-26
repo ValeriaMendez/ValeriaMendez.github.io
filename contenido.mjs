@@ -16,14 +16,21 @@ export const perfil = {
   rol: ['Especialista en Business Intelligence y soluciones web a medida con IA', 'Specialist in Business Intelligence and custom web solutions with AI'],
   titular: ['Tus datos ya tienen las respuestas. Yo las hago visibles.', 'Your data already has the answers. I make them visible.'],
   frase: [
-    'Convierto datos dispersos en decisiones claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
-    'I turn scattered data into clear decisions. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',
+    'Convierto datos dispersos en información clara. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
+    'I turn scattered data into clear information. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',
+  ],
+  destacado: [
+    'Más de 4 años convirtiendo operaciones complejas en decisiones rápidas.',
+    'More than 4 years turning complex operations into fast decisions.',
   ],
   respaldo: [
-    'En más de 4 años pasé del análisis de sistemas a la prevención de fraude y a la coordinación de calidad en telecomunicaciones. He administrado bases de datos, identificado patrones de fraude y elaborado informes para la alta dirección. También he desarrollado proyectos personales para el sector salud (clínicas) y ciberseguridad. Por eso entiendo la operación detrás de cada número y convierto procesos complejos en indicadores que tu equipo puede usar.',
-    'In more than 4 years I have gone from systems analysis to fraud prevention and quality coordination in telecommunications. I have managed databases, identified fraud patterns and prepared reports for senior management. I have also built personal projects for healthcare (clinics) and cybersecurity. That is why I understand the operation behind each number and turn complex processes into indicators your team can use.',
+    'En telecomunicaciones detecté patrones de fraude, automaticé procesos con Python y SQL y creé reportes ejecutivos en Power BI. Conozco la operación por dentro, por eso diseño indicadores para usarse, no para decorar.',
+    'In telecommunications I detected fraud patterns, automated processes with Python and SQL, and built executive reports in Power BI. I know operations from the inside, so I design metrics to be used, not to decorate.',
   ],
-}
+  web: [
+    'Hoy llevo esa experiencia a la web con IA: desde dashboards para clínicas hasta soluciones de ciberseguridad. Cambia el sector, no el método: entiendo tu negocio, ordeno tus datos y los convierto en una herramienta hecha para ti.',
+    'Today I bring that experience to the web with AI: from dashboards for clinics to cybersecurity solutions. The sector changes, the method does not: I understand your business, organize your data and turn it into a tool made for you.',
+  ],}
 
 // Fechas en formato AAAA-MM. `fin: null` significa "Actualidad": al dejar un puesto, escribe aquí el último mes.
 export const experiencia = [

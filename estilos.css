@@ -36,7 +36,7 @@ nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44p
 .cambio{border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:22px;padding-inline:16px}
 .intro{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end;padding-block:clamp(24px,4vw,52px) clamp(28px,3.4vw,44px)}
 .rol{font-size:clamp(20px,2.2vw,25px);line-height:1.25;color:var(--banner-suave);margin-bottom:14px;text-wrap:balance}
-.respaldo-exp{margin-top:12px}
+.intro p+p{margin-top:12px}.intro p.acciones{margin-top:20px}.intro p.destacado{margin-top:24px;font:650 clamp(21px,1.9vw,25px)/1.25 var(--titulo);letter-spacing:-.025em;text-wrap:balance}
 .acciones{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:20px}
 .boton,.enlace{display:inline-flex;align-items:center;min-height:46px;font-weight:600}
 .boton,.portada .boton,.contacto .boton{background:var(--acento);color:var(--acento-ink);text-decoration:none;border-radius:8px;padding:8px 20px}

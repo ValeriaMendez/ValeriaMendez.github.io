@@ -117,10 +117,10 @@ export const proyectos = [
   },
   {
     nombre: 'Pulse Audit',
-    resumen: ['Planificación y análisis de auditorías de calidad', 'Planning and analysis of quality audits'],
+    resumen: ['Auditorías de calidad para una empresa de telecomunicaciones', 'Quality audits for a telecommunications company'],
     texto: [
-      'Ayuda a decidir qué visitar cada día, quién va y a qué técnicos conviene priorizar, y muestra cómo evoluciona el cumplimiento.',
-      'Helps decide what to visit each day, who goes and which technicians to prioritize, and shows how compliance evolves.',
+      'Planifica las auditorías y ayuda a decidir qué visitar cada día, quién va y a qué técnicos conviene priorizar, y muestra cómo evoluciona el cumplimiento.',
+      'Plans the audits and helps decide what to visit each day, who goes and which technicians to prioritize, and shows how compliance evolves.',
     ],
     puntos: [
       ['Agenda por reglas de desempeño, zona, cupos y distancia', 'Scheduling rules based on performance, area, quotas and distance'],

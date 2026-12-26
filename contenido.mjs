@@ -13,11 +13,15 @@ export const sitio = {
 
 export const perfil = {
   nombre: 'Valeria Méndez',
-  rol: ['BI y Data Analyst', 'BI & Data Analyst'],
-  titular: ['Dashboards y soluciones web para decidir con datos', 'Dashboards and web solutions for data-driven decisions'],
+  rol: ['Especialista en Business Intelligence y soluciones web a medida con IA', 'Specialist in Business Intelligence and custom web solutions with AI'],
+  titular: ['Tus datos ya tienen las respuestas. Yo las hago visibles.', 'Your data already has the answers. I make them visible.'],
   frase: [
-    'Diseño reportes en Power BI y dashboards web a la medida de cada equipo, con indicadores claros, filtros y accesos por usuario. Más de 4 años de experiencia, incluido el sector telecomunicaciones.',
-    'I design Power BI reports and web dashboards tailored to each team, with clear indicators, filters and user access. More than 4 years of experience, including the telecommunications sector.',
+    'Convierto datos dispersos en decisiones claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
+    'I turn scattered data into clear decisions. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',
+  ],
+  respaldo: [
+    'En más de 4 años pasé del análisis de sistemas a la prevención de fraude y a la coordinación de calidad en telecomunicaciones. He administrado bases de datos, identificado patrones de fraude y elaborado informes para la alta dirección. También he desarrollado proyectos personales para el sector salud (clínicas) y ciberseguridad. Por eso entiendo la operación detrás de cada número y convierto procesos complejos en indicadores que tu equipo puede usar.',
+    'In more than 4 years I have gone from systems analysis to fraud prevention and quality coordination in telecommunications. I have managed databases, identified fraud patterns and prepared reports for senior management. I have also built personal projects for healthcare (clinics) and cybersecurity. That is why I understand the operation behind each number and turn complex processes into indicators your team can use.',
   ],
 }
 
@@ -116,10 +120,10 @@ export const proyectos = [
   },
   {
     nombre: 'Pulse Audit',
-    resumen: ['Planificación y análisis de auditorías de calidad', 'Planning and analysis of quality audits'],
+    resumen: ['Auditorías de calidad para una empresa de telecomunicaciones', 'Quality audits for a telecommunications company'],
     texto: [
-      'Ayuda a decidir qué visitar cada día, quién va y a qué técnicos conviene priorizar, y muestra cómo evoluciona el cumplimiento.',
-      'Helps decide what to visit each day, who goes and which technicians to prioritize, and shows how compliance evolves.',
+      'Planifica las auditorías y ayuda a decidir qué visitar cada día, quién va y a qué técnicos conviene priorizar, y muestra cómo evoluciona el cumplimiento.',
+      'Plans the audits and helps decide what to visit each day, who goes and which technicians to prioritize, and shows how compliance evolves.',
     ],
     puntos: [
       ['Agenda por reglas de desempeño, zona, cupos y distancia', 'Scheduling rules based on performance, area, quotas and distance'],
@@ -135,7 +139,7 @@ export const proyectos = [
 ]
 
 export const textos = {
-  descripcion: ['Portafolio de Valeria Méndez: Business Intelligence, dashboards en Power BI y soluciones web a medida.', 'Portfolio of Valeria Méndez: business intelligence, Power BI dashboards and custom web solutions.'],
+  descripcion: ['Portafolio de Valeria Méndez: Business Intelligence, dashboards en Power BI y soluciones web a medida con IA.', 'Portfolio of Valeria Méndez: business intelligence, Power BI dashboards and custom web solutions with AI.'],
   saltar: ['Ir al contenido', 'Skip to content'],
   proyectos: ['Proyectos', 'Projects'],
   experiencia: ['Experiencia', 'Experience'],

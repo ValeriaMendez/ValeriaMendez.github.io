@@ -20,8 +20,8 @@ export const perfil = {
     'I turn scattered data into clear decisions. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',
   ],
   respaldo: [
-    'En más de 4 años pasé del análisis de sistemas a la prevención de fraude y a la coordinación de calidad en telecomunicaciones. He administrado bases de datos, identificado patrones de fraude y elaborado informes para la alta dirección. Por eso entiendo la operación detrás de cada número y convierto procesos complejos en indicadores que tu equipo puede usar.',
-    'In more than 4 years I have gone from systems analysis to fraud prevention and quality coordination in telecommunications. I have managed databases, identified fraud patterns and prepared reports for senior management. That is why I understand the operation behind each number and turn complex processes into indicators your team can use.',
+    'En más de 4 años pasé del análisis de sistemas a la prevención de fraude y a la coordinación de calidad en telecomunicaciones. He automatizado procesos con Python y SQL, creado reportes en Power BI, identificado patrones de fraude y elaborado informes para la alta dirección. Por eso entiendo la operación detrás de cada número y convierto lo complejo en indicadores que tu equipo puede usar.',
+    'In more than 4 years I have gone from systems analysis to fraud prevention and quality coordination in telecommunications. I have automated processes with Python and SQL, built Power BI reports, identified fraud patterns and prepared briefings for senior management. That is why I understand the operation behind each number and turn complexity into indicators your team can use.',
   ],
   web: [
     'También creo soluciones web con IA: dashboards diseñados para que las clínicas sigan sus indicadores clave y los equipos de ciberseguridad detecten riesgos a tiempo.',

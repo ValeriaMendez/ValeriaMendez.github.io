@@ -16,8 +16,8 @@ export const perfil = {
   rol: ['BI y Data Analyst', 'BI & Data Analyst'],
   titular: ['Dashboards y soluciones web para decidir con datos', 'Dashboards and web solutions for data-driven decisions'],
   frase: [
-    'Diseño reportes en Power BI y dashboards web a la medida de cada equipo, con indicadores claros, filtros y accesos por usuario. Más de 4 años de experiencia, incluido el sector telecomunicaciones.',
-    'I design Power BI reports and web dashboards tailored to each team, with clear indicators, filters and user access. More than 4 years of experience, including the telecommunications sector.',
+    'Convierto datos dispersos en respuestas claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo. Más de 4 años de experiencia, incluido el sector telecomunicaciones.',
+    'I turn scattered data into clear answers. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time. More than 4 years of experience, including the telecommunications sector.',
   ],
 }
 

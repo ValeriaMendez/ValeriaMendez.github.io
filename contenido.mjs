@@ -28,8 +28,8 @@ export const perfil = {
     'In telecommunications I detected fraud patterns, automated processes with Python and SQL, and built executive reports in Power BI. I know operations from the inside, so I design metrics to be used, not to decorate.',
   ],
   web: [
-    'Hoy llevo esa experiencia a la web con IA: dashboards pensados para clínicas que quieren el control de sus indicadores y para equipos de ciberseguridad que necesitan ver el riesgo antes de que sea un problema.',
-    'Today I bring that experience to the web with AI: dashboards designed for clinics that want control of their metrics and for cybersecurity teams that need to see risk before it becomes a problem.',
+    'Hoy llevo esa experiencia a la web con IA: desde dashboards para clínicas hasta soluciones de ciberseguridad. Cambia el sector, no el método: entiendo tu negocio, ordeno tus datos y los convierto en una herramienta hecha para ti.',
+    'Today I bring that experience to the web with AI: from dashboards for clinics to cybersecurity solutions. The sector changes, the method does not: I understand your business, organize your data and turn it into a tool made for you.',
   ],}
 
 // Fechas en formato AAAA-MM. `fin: null` significa "Actualidad": al dejar un puesto, escribe aquí el último mes.

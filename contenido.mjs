@@ -16,9 +16,10 @@ export const perfil = {
   rol: ['BI y Data Analyst', 'BI & Data Analyst'],
   titular: ['Dashboards y soluciones web para decidir con datos', 'Dashboards and web solutions for data-driven decisions'],
   frase: [
-    'Convierto datos dispersos en respuestas claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo. Más de 4 años de experiencia, incluido el sector telecomunicaciones.',
-    'I turn scattered data into clear answers. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time. More than 4 years of experience, including the telecommunications sector.',
+    'Convierto datos dispersos en decisiones claras. Creo reportes en Power BI y dashboards web a la medida de tu equipo, para que cada persona vea lo que necesita y actúe a tiempo.',
+    'I turn scattered data into clear decisions. I build Power BI reports and web dashboards tailored to your team, so everyone sees what they need and acts in time.',
   ],
+  respaldo: ['Más de 4 años de experiencia, incluido el sector telecomunicaciones.', 'More than 4 years of experience, including the telecommunications sector.'],
 }
 
 // Fechas en formato AAAA-MM. `fin: null` significa "Actualidad": al dejar un puesto, escribe aquí el último mes.
